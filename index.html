@@ -1,0 +1,1174 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" /><meta name="theme-color" content="#0F2438" /><meta name="apple-mobile-web-app-capable" content="yes" /><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" /><title>بنك الإتقان التفاعلي (v2) — MATH 636</title><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Readex+Pro:wght@600;700&display=swap" rel="stylesheet" /><style>:root{--bg:#F6F5F0;--bg-dot:rgba(15,36,56,0.055);--surface:#FFFFFF;--surface-2:#FAF9F6;--surface-muted:#F1EFE9;--ink:#0F2438;--ink-2:#334155;--muted:#64748B;--accent:#0D7A6F;--accent-hover:#0A635A;--accent-soft:#E9F7F5;--accent-ring:rgba(13,122,111,0.22);--ok:#047857;--ok-soft:#ECFDF5;--ok-border:rgba(4,120,87,0.28);--err:#BE123C;--err-soft:#FFF1F2;--err-border:rgba(190,18,60,0.28);--warn:#B45309;--warn-soft:#FEF7E0;--warn-border:rgba(180,83,9,0.28);--p1-bg:#E6F2FA;--p1-fg:#0C4A6E;--p2-bg:#E9F7F5;--p2-fg:#0D5C53;--p3-bg:#FEF3E2;--p3-fg:#9A3412;--ring-border:rgba(15,36,56,0.08);--ring-strong:rgba(15,36,56,0.14);--shadow-xs:0 0 0 1px rgba(15,36,56,0.06),0 1px 2px rgba(15,36,56,0.04);--shadow-md:0 0 0 1px rgba(15,36,56,0.06),0 4px 12px -2px rgba(15,36,56,0.06),0 14px 32px -10px rgba(15,36,56,0.08);--shadow-hero:0 16px 36px -14px rgba(15,36,56,0.38);--radius-lg:20px;--radius-md:14px;--radius-sm:10px;--ease-out:cubic-bezier(0.22,1,0.36,1);--font-display:"Readex Pro","IBM Plex Sans Arabic","SF Arabic",-apple-system,BlinkMacSystemFont,sans-serif;--font-body:"IBM Plex Sans Arabic","SF Arabic",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--font-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;}[data-theme="dark"]{--bg:#0B121A;--bg-dot:rgba(255,255,255,0.04);--surface:#131E2B;--surface-2:#182534;--surface-muted:#1E2E40;--ink:#F1F5F9;--ink-2:#CBD5E1;--muted:#94A3B8;--accent:#2DD4BF;--accent-hover:#14B8A6;--accent-soft:rgba(45,212,191,0.13);--accent-ring:rgba(45,212,191,0.25);--ok:#34D399;--ok-soft:rgba(16,185,129,0.14);--ok-border:rgba(52,211,153,0.35);--err:#FB7185;--err-soft:rgba(244,63,94,0.14);--err-border:rgba(251,113,133,0.35);--warn:#FBBF24;--warn-soft:rgba(245,158,11,0.14);--warn-border:rgba(251,191,36,0.32);--p1-bg:rgba(56,189,248,0.14);--p1-fg:#7DD3FC;--p2-bg:rgba(45,212,191,0.14);--p2-fg:#5EEAD4;--p3-bg:rgba(251,146,60,0.14);--p3-fg:#FDBA74;--ring-border:rgba(255,255,255,0.08);--ring-strong:rgba(255,255,255,0.16);--shadow-xs:0 0 0 1px rgba(255,255,255,0.07),0 1px 2px rgba(0,0,0,0.3);--shadow-md:0 0 0 1px rgba(255,255,255,0.08),0 12px 32px -10px rgba(0,0,0,0.55);--shadow-hero:0 16px 36px -14px rgba(0,0,0,0.65);}*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}html,body{margin:0;padding:0;background-color:var(--bg);background-image:radial-gradient(var(--bg-dot) 1px,transparent 1px);background-size:20px 20px;color:var(--ink);font-family:var(--font-body);line-height:1.75;-webkit-text-size-adjust:100%;overflow-x:hidden;}.app{max-width:780px;margin-inline:auto;padding:16px 16px 110px;}.hero{background:#0F2438;color:#F8FAFC;border-radius:var(--radius-lg);padding:18px 20px;box-shadow:var(--shadow-hero);margin-block-end:14px;position:relative;overflow:hidden;}[data-theme="dark"] .hero{background:#132436;box-shadow:var(--shadow-md);}.hero::after{content:"";position:absolute;inset-inline-end:-42px;top:-42px;width:160px;height:160px;border-radius:999px;background:radial-gradient(circle,rgba(13,122,111,0.35),transparent 70%);pointer-events:none;}.hero-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-block-end:8px;position:relative;z-index:1;}.hero-body{position:relative;z-index:1;}.hero-kicker{display:inline-flex;align-items:center;gap:6px;font-size:0.75rem;font-weight:600;color:#99F6E4;}.hero h1{margin:0;font-family:var(--font-display);font-size:1.22rem;font-weight:700;line-height:1.35;text-wrap:balance;color:#FFFFFF;}.hero-sub{margin:8px 0 0;font-size:0.82rem;color:#CBD5E1;line-height:1.65;text-wrap:pretty;}.hero-breakdown{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);display:grid;gap:5px;font-size:0.8rem;color:#E2E8F0;line-height:1.6;}.hero-breakdown strong{color:#FFFFFF;font-weight:700;}.hero-breakdown .hb-note{color:#99F6E4;font-size:0.77rem;margin-block-start:2px;}.hero-actions{display:flex;align-items:center;gap:8px;flex-shrink:0;}.icon-btn{width:40px;height:40px;border-radius:12px;border:1px solid rgba(255,255,255,0.16);background:rgba(255,255,255,0.08);color:#FFFFFF;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:transform 0.15s var(--ease-out),background 0.15s;}.icon-btn:hover{background:rgba(255,255,255,0.16);}.icon-btn:active{transform:scale(0.95);}.course-pill{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.18);padding:6px 12px;border-radius:999px;font-family:var(--font-mono);font-size:0.78rem;font-weight:600;color:#F8FAFC;white-space:nowrap;}.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;margin-block-end:10px;-webkit-overflow-scrolling:touch;scrollbar-width:none;}.tabs::-webkit-scrollbar{display:none;}.tab{border:0;background:var(--surface);color:var(--ink-2);box-shadow:var(--shadow-xs);border-radius:12px;padding:8px 14px;min-height:40px;font-size:0.82rem;font-family:inherit;font-weight:600;cursor:pointer;white-space:nowrap;flex-shrink:0;display:inline-flex;align-items:center;gap:6px;transition:transform 0.15s var(--ease-out),background 0.18s,color 0.18s,box-shadow 0.18s;}.tab:active{transform:scale(0.97);}.tab.active{background:var(--ink);color:#FFFFFF;box-shadow:0 6px 16px -6px rgba(15,36,56,0.35);}[data-theme="dark"] .tab.active{background:var(--accent);color:#06211E;}.tab-count{font-variant-numeric:tabular-nums;font-size:0.74rem;opacity:0.82;background:rgba(127,127,127,0.14);padding:1px 7px;border-radius:999px;}.tab.active .tab-count{background:rgba(255,255,255,0.18);opacity:1;}[data-theme="dark"] .tab.active .tab-count{background:rgba(6,33,30,0.16);}.tab-done-dot{width:7px;height:7px;border-radius:999px;background:var(--ok);display:inline-block;}.telemetry{background:var(--surface);border-radius:var(--radius-md);padding:12px 14px;box-shadow:var(--shadow-xs);margin-block-end:12px;}.telemetry-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-block-end:10px;}.round-pill{display:inline-flex;align-items:center;gap:6px;font-size:0.8rem;font-weight:700;padding:4px 11px;border-radius:999px;background:var(--accent-soft);color:var(--accent);}.round-pill.retry{background:var(--warn-soft);color:var(--warn);}.stats-inline{display:flex;align-items:center;gap:12px;font-size:0.8rem;font-weight:600;font-variant-numeric:tabular-nums;flex-wrap:wrap;}.st-item{display:inline-flex;align-items:center;gap:4px;color:var(--muted);}.st-item strong{color:var(--ink);font-weight:700;}.st-item.ok strong{color:var(--ok);}.st-item.err strong{color:var(--err);}.st-item.rem strong{color:var(--warn);}.progress-track{height:7px;background:var(--surface-muted);border-radius:999px;overflow:hidden;display:flex;gap:2px;}.prog-ok{background:var(--ok);border-radius:999px;transition:width 0.35s var(--ease-out);}.prog-err{background:var(--err);border-radius:999px;transition:width 0.35s var(--ease-out);}.retry-banner{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:var(--warn-soft);border:1px solid var(--warn-border);color:var(--warn);border-radius:var(--radius-md);padding:10px 14px;margin-block-end:12px;font-size:0.83rem;font-weight:600;}.retry-banner-text{display:flex;align-items:center;gap:8px;line-height:1.5;}.retry-exit-btn{border:1px solid var(--warn-border);background:var(--surface);color:var(--warn);border-radius:8px;padding:5px 10px;font-family:inherit;font-size:0.77rem;font-weight:700;cursor:pointer;}.controls{display:flex;flex-wrap:wrap;gap:6px;margin-block-end:12px;align-items:center;}.chip-btn{border:0;background:var(--surface);color:var(--ink-2);box-shadow:var(--shadow-xs);border-radius:10px;padding:6px 11px;min-height:36px;font-size:0.78rem;font-family:inherit;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:5px;transition:transform 0.14s var(--ease-out),background 0.15s,color 0.15s;}.chip-btn:active{transform:scale(0.96);}.chip-btn.on{background:var(--accent-soft);color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent);}.chip-btn.danger{color:var(--err);}.chip-btn.danger:hover{background:var(--err-soft);}.card{background:var(--surface);border-radius:var(--radius-lg);padding:20px 18px;box-shadow:var(--shadow-md);animation:cardIn 0.24s var(--ease-out);}@keyframes cardIn{from{opacity:0;transform:translateY(8px) scale(0.99);}to{opacity:1;transform:translateY(0) scale(1);}}@media (prefers-reduced-motion:reduce){.card{animation:none;}}.card-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-block-end:14px;padding-block-end:12px;border-bottom:1px solid var(--ring-border);}.badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center;}.badge{font-size:0.73rem;font-weight:700;padding:3px 9px;border-radius:7px;line-height:1.4;}.badge-p1{background:var(--p1-bg);color:var(--p1-fg);}.badge-p2{background:var(--p2-bg);color:var(--p2-fg);}.badge-p3{background:var(--p3-bg);color:var(--p3-fg);}.badge-src{background:var(--surface-muted);color:var(--muted);}.badge-retry{background:var(--err-soft);color:var(--err);}.meta-right{display:flex;align-items:center;gap:8px;}.counter{font-size:0.82rem;color:var(--muted);font-weight:700;font-variant-numeric:tabular-nums;background:var(--surface-muted);padding:3px 9px;border-radius:8px;}.bookmark-btn{border:0;box-shadow:var(--shadow-xs);background:var(--surface-2);color:var(--muted);border-radius:9px;padding:5px 10px;min-height:32px;font-size:0.78rem;font-family:inherit;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:4px;transition:transform 0.14s var(--ease-out),background 0.15s,color 0.15s;}.bookmark-btn:active{transform:scale(0.95);}.bookmark-btn.saved{background:var(--warn-soft);color:var(--warn);box-shadow:inset 0 0 0 1.5px var(--warn-border);}.q-en{direction:ltr;text-align:left;font-size:1.03rem;font-weight:600;color:var(--ink);line-height:1.65;background:var(--surface-2);border-left:4px solid var(--accent);padding:13px 15px;border-radius:12px;margin-block-end:10px;word-break:break-word;}.q-ar{font-size:0.94rem;color:var(--ink-2);line-height:1.8;margin-block-end:16px;padding-inline:2px;text-wrap:pretty;}.q-ar-only{font-size:1.06rem;font-weight:600;color:var(--ink);line-height:1.85;background:var(--surface-2);border-inline-start:4px solid var(--accent);padding:14px 16px;border-radius:12px;margin-block-end:16px;text-wrap:pretty;}sub,sup{font-size:0.72em;line-height:0;}.options{display:grid;gap:10px;}.options.tf{grid-template-columns:1fr 1fr;}.opt-btn{width:100%;min-height:52px;text-align:start;border:0;box-shadow:0 0 0 1.5px var(--ring-strong);background:var(--surface);color:var(--ink);border-radius:var(--radius-md);padding:12px 14px;font-size:0.95rem;font-family:inherit;font-weight:600;cursor:pointer;display:flex;align-items:center;gap:12px;line-height:1.55;transition:transform 0.14s var(--ease-out),background 0.16s,box-shadow 0.16s,color 0.16s;}.opt-btn:hover{background:var(--surface-2);box-shadow:0 0 0 1.5px var(--accent);}.opt-btn:active{transform:scale(0.985);}.opt-btn.ltr{direction:ltr;text-align:left;}.opt-btn.tf-btn{justify-content:center;font-size:1rem;padding-block:15px;}.opt-key{width:30px;height:30px;border-radius:9px;background:var(--surface-muted);color:var(--ink-2);font-family:var(--font-mono);font-size:0.8rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;transition:background 0.16s,color 0.16s;}.opt-btn.correct{background:var(--ok-soft);box-shadow:0 0 0 2px var(--ok);color:var(--ok);}.opt-btn.correct .opt-key{background:var(--ok);color:#FFFFFF;}.opt-btn.wrong{background:var(--err-soft);box-shadow:0 0 0 2px var(--err);color:var(--err);}.opt-btn.wrong .opt-key{background:var(--err);color:#FFFFFF;}.feedback{margin-block-start:16px;border-radius:var(--radius-md);padding:14px 16px;font-size:0.9rem;line-height:1.8;animation:cardIn 0.2s var(--ease-out);}.feedback.ok{background:var(--ok-soft);border:1px solid var(--ok-border);color:var(--ink);}.feedback.no{background:var(--err-soft);border:1px solid var(--err-border);color:var(--ink);}.feedback-head{display:flex;align-items:center;gap:7px;font-weight:700;font-size:0.95rem;margin-block-end:6px;}.feedback.ok .feedback-head{color:var(--ok);}.feedback.no .feedback-head{color:var(--err);}.warn-note{margin-block-start:10px;padding:9px 12px;border-radius:10px;background:var(--warn-soft);border:1px solid var(--warn-border);color:var(--warn);font-size:0.84rem;font-weight:600;}.round-ready-bar{margin-block-start:14px;padding:14px 16px;border-radius:var(--radius-md);background:var(--surface-2);border:1.5px solid var(--accent);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;animation:cardIn 0.22s var(--ease-out);}.round-ready-bar.has-err{border-color:var(--warn);background:var(--warn-soft);}.round-ready-msg{font-size:0.88rem;font-weight:700;color:var(--ink);line-height:1.5;}.round-ready-btn{border:0;background:var(--accent);color:#FFFFFF;border-radius:11px;padding:10px 16px;font-family:inherit;font-size:0.88rem;font-weight:700;cursor:pointer;min-height:42px;transition:transform 0.14s var(--ease-out),background 0.15s;}.round-ready-bar.has-err .round-ready-btn{background:var(--warn);}.round-ready-btn:active{transform:scale(0.97);}.summary-wrap{text-align:center;padding:8px 4px;}.ring-box{width:128px;height:128px;margin:4px auto 14px;position:relative;display:grid;place-items:center;}.ring-svg{width:128px;height:128px;transform:rotate(-90deg);}.ring-bg{fill:none;stroke:var(--surface-muted);stroke-width:10;}.ring-fg{fill:none;stroke:var(--ok);stroke-width:10;stroke-linecap:round;transition:stroke-dashoffset 0.7s var(--ease-out);}.ring-fg.warn{stroke:var(--warn);}.ring-label{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;}.ring-pct{font-family:var(--font-display);font-size:1.55rem;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1;color:var(--ink);}.ring-frac{font-size:0.78rem;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums;margin-block-start:2px;}.summary-title{font-family:var(--font-display);font-size:1.24rem;font-weight:700;margin:0 0 8px;color:var(--ink);text-wrap:balance;}.summary-sub{font-size:0.92rem;color:var(--ink-2);max-width:52ch;margin:0 auto 18px;line-height:1.75;text-wrap:pretty;}.summary-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-block-end:18px;}.sum-box{background:var(--surface-2);box-shadow:var(--shadow-xs);border-radius:12px;padding:10px 8px;}.sum-val{display:block;font-family:var(--font-display);font-size:1.2rem;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.25;}.sum-lbl{font-size:0.74rem;color:var(--muted);font-weight:600;}.sum-val.ok{color:var(--ok);}.sum-val.err{color:var(--err);}.sum-val.accent{color:var(--accent);}.cta-stack{display:flex;flex-direction:column;gap:10px;max-width:440px;margin:0 auto 20px;}.cta-primary{border:0;background:var(--accent);color:#FFFFFF;border-radius:14px;padding:14px 20px;min-height:52px;font-family:var(--font-display);font-size:0.98rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 8px 20px -6px var(--accent-ring);transition:transform 0.14s var(--ease-out),background 0.15s;}.cta-primary.retry-cta{background:#B45309;box-shadow:0 8px 20px -6px rgba(180,83,9,0.35);}.cta-primary:hover{filter:brightness(1.05);}.cta-primary:active{transform:scale(0.98);}.cta-secondary-row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;}.cta-ghost{border:0;box-shadow:var(--shadow-xs);background:var(--surface-2);color:var(--ink-2);border-radius:11px;padding:10px 14px;min-height:42px;font-family:inherit;font-size:0.84rem;font-weight:600;cursor:pointer;transition:transform 0.14s var(--ease-out),background 0.15s;}.cta-ghost:active{transform:scale(0.97);}.mistakes-list{text-align:start;background:var(--surface-2);border-radius:var(--radius-md);padding:14px;box-shadow:var(--shadow-xs);margin-block-start:6px;}.mistakes-head{font-size:0.84rem;font-weight:700;color:var(--err);margin:0 0 10px;display:flex;align-items:center;gap:6px;}.mistake-row{padding:10px 12px;border-radius:10px;background:var(--surface);box-shadow:var(--shadow-xs);margin-block-end:8px;}.mistake-row:last-child{margin-block-end:0;}.mistake-src{font-size:0.72rem;font-weight:700;color:var(--muted);margin-block-end:3px;}.mistake-q{font-size:0.86rem;font-weight:600;color:var(--ink);line-height:1.6;}.mistake-q.ltr{direction:ltr;text-align:left;}.jump-box{margin-block-start:16px;background:var(--surface);border-radius:var(--radius-md);padding:14px;box-shadow:var(--shadow-xs);}.jump-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-block-end:10px;}.jump-title{font-size:0.8rem;font-weight:700;color:var(--muted);margin:0;}.jump-legend{display:flex;gap:10px;font-size:0.73rem;color:var(--muted);}.leg-dot{display:inline-flex;align-items:center;gap:4px;}.leg-dot i{width:8px;height:8px;border-radius:999px;display:inline-block;}.jump-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(36px,1fr));gap:6px;}.jdot{height:36px;border-radius:10px;border:0;box-shadow:var(--shadow-xs);background:var(--surface-2);color:var(--ink-2);font-size:0.79rem;font-weight:700;font-family:var(--font-mono);font-variant-numeric:tabular-nums;cursor:pointer;transition:transform 0.12s var(--ease-out),background 0.14s;}.jdot:active{transform:scale(0.92);}.jdot.ok{background:var(--ok-soft);color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok-border);}.jdot.no{background:var(--err-soft);color:var(--err);box-shadow:inset 0 0 0 1px var(--err-border);}.jdot.saved{box-shadow:inset 0 0 0 2px #F59E0B;}.jdot.curr{outline:2.5px solid var(--accent);outline-offset:1px;font-weight:800;}.bottom-dock{position:fixed;inset-inline:0;bottom:0;z-index:40;padding:10px 14px calc(10px+env(safe-area-inset-bottom));background:rgba(246,245,240,0.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--ring-border);}[data-theme="dark"] .bottom-dock{background:rgba(11,18,26,0.88);}.dock-inner{max-width:780px;margin-inline:auto;display:grid;grid-template-columns:1fr 1.35fr;gap:10px;}.nav-btn{min-height:48px;border-radius:13px;border:0;box-shadow:var(--shadow-xs);background:var(--surface);color:var(--ink);font-family:inherit;font-size:0.94rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:transform 0.14s var(--ease-out),background 0.15s,opacity 0.15s;}.nav-btn:active:not(:disabled){transform:scale(0.97);}.nav-btn.primary{background:var(--ink);color:#FFFFFF;box-shadow:0 6px 16px -6px rgba(15,36,56,0.35);}[data-theme="dark"] .nav-btn.primary{background:var(--accent);color:#06211E;}.nav-btn.finish-warn{background:#B45309;color:#FFFFFF;}.nav-btn.finish-ok{background:#047857;color:#FFFFFF;}.nav-btn:disabled{opacity:0.4;cursor:not-allowed;}.empty-state{text-align:center;padding:36px 16px;color:var(--muted);}.empty-state strong{display:block;color:var(--ink);margin-block-end:6px;font-size:1rem;}.footer-note{text-align:center;font-size:0.75rem;color:var(--muted);margin-block-start:16px;}#confettiCanvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60;}@media (max-width:560px){.app{padding:12px 12px 104px;}.hero{padding:15px 15px;border-radius:16px;}.hero h1{font-size:1.08rem;}.card{padding:16px 14px;border-radius:16px;}.summary-stats{gap:7px;}.options.tf{grid-template-columns:1fr 1fr;}}</style></head><body><canvas id="confettiCanvas" aria-hidden="true"></canvas><div class="app"><header class="hero"><div class="hero-top"><div class="hero-kicker"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg><span>60 سؤالاً (30 صح وخطأ + 30 اختياري) · 39 من الدكتور + 21 من المنهج</span></div><div class="hero-actions"><span class="course-pill"><bdi dir="ltr">MATH 636</bdi></span><button class="icon-btn" id="btnTheme" type="button" aria-label="تبديل المظهر الفاتح والداكن" title="تبديل المظهر"><svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></div></div><div class="hero-body"><h1>بنك الصح والخطأ والاختياري — الطرق الحسابية</h1><div class="hero-breakdown"><div><strong>من ملف المراجعة الأخيرة التي أرسلها الدكتور (<bdi dir="ltr">8.pdf</bdi>) — 39 سؤالاً:</strong> 19 صح وخطأ + 20 اختيار إجابة صحيحة (15 اختياري عام + 5 أويلر).</div><div><strong>باقي الأسئلة — 21 سؤالاً أساسياً اختيرت من المنهج بالكامل (الميد وشابتر 4–6):</strong> 11 صح وخطأ + 10 اختيار إجابة صحيحة.</div><div class="hb-note">نظام الإتقان التلقائي: يعيد لك الأخطاء جولة بعد جولة حتى تحفظها وتتقنها 100%.</div></div></div></header><nav class="tabs" id="tabs" aria-label="أقسام المنهج"><button class="tab active" data-cat="all"><span>الكل</span><span class="tab-count">60</span></button><button class="tab" data-cat="p1_tf"><span>1: صح/خطأ <bdi dir="ltr">8.pdf</bdi></span><span class="tab-count">19</span></button><button class="tab" data-cat="p1_mcq"><span>1: اختياري <bdi dir="ltr">8.pdf</bdi></span><span class="tab-count">15</span></button><button class="tab" data-cat="p1_euler"><span>1: أويلر <bdi dir="ltr">8.pdf</bdi></span><span class="tab-count">5</span></button><button class="tab" data-cat="p2_curr"><span>2: صح/خطأ المنهج</span><span class="tab-count">11</span></button><button class="tab" data-cat="p3_mcq"><span>3: اختياري المنهج</span><span class="tab-count">10</span></button></nav><section class="telemetry" aria-label="تقدم الجولة الحالية"><div class="telemetry-top"><span class="round-pill" id="roundPill">الجولة 1 · الجولة الأساسية</span><div class="stats-inline"><span class="st-item">الأسئلة <strong id="sTotal">0</strong></span><span class="st-item ok">صحيح <strong id="sCorrect">0</strong></span><span class="st-item err">خطأ <strong id="sWrong">0</strong></span><span class="st-item rem">متبقٍ <strong id="sLeft">0</strong></span></div></div><div class="progress-track" role="progressbar" aria-label="نسبة إنجاز الجولة"><div class="prog-ok" id="progOk" style="width:0%"></div><div class="prog-err" id="progNo" style="width:0%"></div></div></section><div class="retry-banner" id="retryBanner" style="display:none;"><div class="retry-banner-text"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg><span id="retryBannerText">جولة تثبيت الأخطاء</span></div><button class="retry-exit-btn" id="btnExitRetry" type="button">إعادة القسم كامل</button></div><div class="controls" id="controlsBar"><button class="chip-btn" id="btnOnlyUnanswered" type="button">غير المحلولة فقط</button><button class="chip-btn" id="btnOnlySaved" type="button">المحفوظة ★</button><button class="chip-btn" id="btnShuffle" type="button">خلط الأسئلة</button><button class="chip-btn" id="btnViewSummary" type="button" style="display:none;">نتيجة الجولة</button><button class="chip-btn danger" id="btnResetSection" type="button">تصفير القسم</button></div><main class="card" id="quizCard" aria-live="polite"></main><section class="jump-box" id="jumpBox"><div class="jump-head"><p class="jump-title" id="jumpTitle">خريطة أسئلة الجولة</p><div class="jump-legend"><span class="leg-dot"><i style="background:var(--ok)"></i>صحيح</span><span class="leg-dot"><i style="background:var(--err)"></i>خطأ</span><span class="leg-dot"><i style="background:#F59E0B"></i>محفوظ</span></div></div><div class="jump-grid" id="jumpGrid"></div></section><p class="footer-note">يُحفظ تقدمك وجولات الإتقان تلقائياً على جهازك · اختصارات الماك: الأسهم للتنقل والأرقام 1–5 للاختيار</p></div><div class="bottom-dock" id="bottomDock"><div class="dock-inner"><button class="nav-btn" id="btnPrev" type="button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg><span>السابق</span></button><button class="nav-btn primary" id="btnNext" type="button"><span id="btnNextLabel">التالي</span><svg id="btnNextIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button></div></div><script>const QUESTIONS = [
+{
+id: "p1_tf_1", phase: 1, cat: "p1_tf", type: "tf", src: "8.pdf ص 5 — #1",
+en: "Euler’s method has local truncation error O(h²) and global error O(h).",
+ar: "طريقة أويلر لها خطأ بتر محلي من الرتبة الثانية O(h²) وخطأ عام من الرتبة الأولى O(h).",
+ans: true,
+exp: "صحيح. خطأ الخطوة الواحدة (Local Truncation Error) لأويلر الصريح هو O(h²)، وبعد تراكم N خطوة يصبح الخطأ العام (Global Error) من الرتبة O(h)."
+},
+{
+id: "p1_tf_2", phase: 1, cat: "p1_tf", type: "tf", src: "8.pdf ص 5 — #2",
+en: "The classical RK4 method needs four evaluations of f per step and its global error is O(h⁵).",
+ar: "طريقة RK4 الكلاسيكية تحتاج 4 تقييمات للدالة في كل خطوة وخطؤها العام O(h⁵).",
+ans: false,
+exp: "خطأ. هي فعلاً تحتاج 4 تقييمات للدالة (k1, k2, k3, k4)، لكن الخطأ العام (Global Error) هو O(h⁴) وليس O(h⁵)؛ أما O(h⁵) فهو خطأ البتر المحلي (LTE)."
+},
+{
+id: "p1_tf_3", phase: 1, cat: "p1_tf", type: "tf", src: "8.pdf ص 5 — #3",
+en: "For linear multistep methods, consistency alone guarantees convergence.",
+ar: "في الطرق الخطية متعددة الخطوات، الاتساق (Consistency) وحده يضمن التقارب (Convergence).",
+ans: false,
+exp: "خطأ. طبقاً لمبرهنة دالكويست (Dahlquist)، التقارب يحتاج شرطين معاً: الاتساق (Consistency) + استقرار الصفر (Zero-Stability)."
+},
+{
+id: "p1_tf_4", phase: 1, cat: "p1_tf", type: "tf", src: "8.pdf ص 5 — #4",
+en: "The real interval of absolute stability of Euler’s method is −2 < λh < 0.",
+ar: "الفترة الحقيقية للاستقرار المطلق لطريقة أويلر الصريح هي −2 < λh < 0.",
+ans: true,
+exp: "صحيح. دالة الاستقرار لأويلر الصريح هي E(z) = 1 + z، والشرط |1 + z| < 1 على المحور الحقيقي يعطي −2 < λh < 0."
+},
+{
+id: "p1_tf_5", phase: 1, cat: "p1_tf", type: "tf", src: "8.pdf ص 5 — #5",
+en: "The backward Euler method is absolutely stable for every λh with Re(λh) < 0 (A-stable).",
+ar: "طريقة أويلر الضمني (Backward Euler) مستقرة مطلقاً لكل λh جزؤه الحقيقي سالب (A-stable).",
+ans: true,
+exp: "صحيح. دالة الاستقرار هي E(z) = 1 / (1 − z)، ولكل Re(z) < 0 يكون |1 − z| > 1 أي |E(z)| < 1 دائماً."
+},
+{
+id: "p1_tf_6", phase: 1, cat: "p1_tf", type: "tf", src: "8.pdf ص 5 — #6",
+en: "Every second-order two-stage Runge–Kutta method applied to y' = λy gives E(λh) = 1 + λh + (λh)²/2.",
+ar: "كل طريقة RK2 ذات مرحلتين ورتبة ثانية تعطي عند تطبيقها على y' = λy نفس دالة الاستقرار 1 + λh + (λh)²/2.",
+ans: true,
+exp: "صحيح. سواءً استخدمت Euler-Cauchy أو Midpoint أو أي RK2 قياسية، فكلها تشترك في نفس كثيرة الاستقرار من الدرجة الثانية."
+},
+{
+id: "p1_tf_8", phase: 1, cat: "p1_tf", type: "tf", src: "8.pdf ص 5 — #8 (حُذف #7)",
+en: "Adams–Bashforth methods are implicit methods.",
+ar: "طرق Adams–Bashforth هي طرق ضمنية (Implicit).",
+ans: false,
+exp: "خطأ. طرق Adams–Bashforth صريحة (Explicit)، أما الطرق الضمنية (Implicit) فهي طرق Adams–Moulton."
+},
+{
+id: "p1_tf_9", phase: 1, cat: "p1_tf", type: "tf", src: "8.pdf ص 5 — #9",
+en: "Multistep methods are self-starting.",
+ar: "الطرق متعددة الخطوات (Multistep) ذاتية البدء (Self-starting).",
+ans: false,
+exp: "خطأ. الطرق متعددة الخطوات ليست ذاتية البدء، بل تحتاج طريقة خطوة واحدة (مثل Taylor أو RK4) لحساب القيم الابتدائية الأولى."
+},
+{
+id: "p1_tf_10", phase: 1, cat: "p1_tf", type: "tf", src: "8.pdf ص 5 — #10",
+en: "In a predictor–corrector scheme the predictor is explicit and the corrector is implicit.",
+ar: "في طريقة المتنبئ والمصحّح (Predictor–Corrector)، يكون المتنبئ صريحاً والمصحّح ضمنياً.",
+ans: true,
+exp: "صحيح. نستخدم صيغة صريحة (مثل Adams–Bashforth أو Milne Predictor) للتنبؤ أولاً، ثم صيغة ضمنية (مثل Adams–Moulton أو Simpson) للتصحيح."
+},
+{
+id: "p1_tf_11", phase: 1, cat: "p1_tf", type: "tf", src: "8.pdf ص 5 — #11",
+en: "The central approximation u''_j ≈ (u_{j+1} − 2u_j + u_{j−1})/h² has truncation error O(h).",
+ar: "التقريب المركزي للمشتقة الثانية u''_j ≈ (u_{j+1} − 2u_j + u_{j−1})/h² له خطأ بتر O(h).",
+ans: false,
+exp: "خطأ. خطأ البتر للتقريب المركزي للمشتقة الثانية هو O(h²) وليس O(h) لأن الحدود الفردية تُلغى عند جمع مفكوك تايلور."
+},
+{
+id: "p1_tf_12", phase: 1, cat: "p1_tf", type: "tf", src: "8.pdf ص 5 — #12",
+en: "Imposing a derivative boundary condition with central differences requires fictitious (ghost) points outside the domain.",
+ar: "تطبيق شرط حدي يحتوي مشتقة باستخدام الفروقات المركزية يتطلب نقاطاً وهمية (Ghost points) خارج المجال.",
+ans: true,
+exp: "صحيح. مثلاً عند x = 0 يظهر الحد u_{−1} خارج المجال، ثم نستخدم الشرط الحدي لحذف النقطة الوهمية."
+},
+{
+id: "p1_tf_13", phase: 1, cat: "p1_tf", type: "tf", src: "8.pdf ص 5 — #13",
+en: "The truncation error of the five-point formula for Laplace’s equation is O(h⁴).",
+ar: "خطأ البتر لصيغة النقاط الخمس (Five-point formula) لمعادلة لابلاس هو O(h⁴).",
+ans: false,
+exp: "خطأ. خطأ البتر لصيغة النقاط الخمس القياسية هو O(h²) وليس O(h⁴)."
+},
+{
+id: "p1_tf_14", phase: 1, cat: "p1_tf", type: "tf", src: "8.pdf ص 5 — #14",
+en: "If A is strictly diagonally dominant, the Jacobi and Gauss–Seidel methods converge for any initial guess.",
+ar: "إذا كانت المصفوفة A مهيمنة قطرياً بشدة، فإن طريقتي Jacobi و Gauss–Seidel تتقاربان لأي تخمين ابتدائي.",
+ans: true,
+exp: "صحيح. الهيمنة القطرية الشديدة شرط كافٍ لتقارب الطريقتين مهما كان التخمين الابتدائي."
+},
+{
+id: "p1_tf_15", phase: 1, cat: "p1_tf", type: "tf", src: "8.pdf ص 5 — #15",
+en: "A necessary condition for convergence of the SOR method is 0 < ω < 2.",
+ar: "الشرط الضروري لتقارب طريقة SOR هو 0 < ω < 2.",
+ans: true,
+exp: "صحيح. طبقاً لمبرهنة كاهان (Kahan)، لا يمكن أن تتقارب SOR إلا إذا كان معامل الاسترخاء داخل الفترة المفتوحة (0, 2)."
+},
+{
+id: "p1_tf_16", phase: 1, cat: "p1_tf", type: "tf", src: "8.pdf ص 5 — #16",
+en: "For a consistently ordered matrix, ρ(L₁) = [ρ(B)]², so Gauss–Seidel converges asymptotically twice as fast as Jacobi.",
+ar: "للمصفوفة المرتبة بانتظام، ρ(L₁) = [ρ(B)]²، لذا تتقارب Gauss–Seidel بسرعة تقارب ضعف Jacobi.",
+ans: true,
+exp: "صحيح. لأن معدل التقارب R_∞ = −ln ρ، فإن −ln(ρ²) = 2(−ln ρ) أي ضعف سرعة جاكوبي."
+},
+{
+id: "p1_tf_17", phase: 1, cat: "p1_tf", type: "tf", src: "8.pdf ص 5 — #17",
+en: "At the optimal relaxation factor, ρ(L_{ω_b}) = ω_b − 1.",
+ar: "عند معامل الاسترخاء الأمثل ω_b يكون نصف القطر الطيفي ρ(L_{ω_b}) = ω_b − 1.",
+ans: true,
+exp: "صحيح. هذه من علاقات يونغ الأساسية؛ انتبه فقط لعدم خلطها مع ρ(B) الخاصة بجاكوبي!"
+},
+{
+id: "p1_tf_18", phase: 1, cat: "p1_tf", type: "tf", src: "8.pdf ص 5 — #18",
+en: "The explicit (FTCS) scheme for u_t = u_{xx} is stable for any value of r = k/h².",
+ar: "طريقة FTCS الصريحة لمعادلة الحرارة مستقرة لأي قيمة للنسبة r = k/h².",
+ans: false,
+exp: "خطأ. طريقة FTCS مستقرة بشروط فقط: يجب أن يكون 0 < r ≤ 1/2 (أو 0.5)."
+},
+{
+id: "p1_tf_19", phase: 1, cat: "p1_tf", type: "tf", src: "8.pdf ص 5 — #19",
+en: "The Crank–Nicolson scheme is unconditionally stable and is second-order accurate in both t and x.",
+ar: "طريقة Crank–Nicolson مستقرة بلا شروط ودقتها من الرتبة الثانية في الزمن والمكان معاً.",
+ans: true,
+exp: "صحيح. مستقرة لكل r > 0، وخطأ بترها O(k² + h²)."
+},
+{
+id: "p1_tf_20", phase: 1, cat: "p1_tf", type: "tf", src: "8.pdf ص 5 — #20",
+en: "If ρ(G) = 0.1, about 7 iterations are needed to reduce the error by a factor 10⁻⁷.",
+ar: "إذا كان ρ(G) = 0.1، فنحتاج تقريباً 7 تكرارات لتقليل الخطأ بمقدار 10⁻⁷.",
+ans: true,
+exp: "صحيح. لأن (0.1)^7 = 10⁻⁷، وبصيغة القانون: k ≈ ln(10⁷) / (−ln(0.1)) = 7."
+},
+{
+id: "p1_mcq_1", phase: 1, cat: "p1_mcq", type: "mcq", src: "8.pdf ص 6 — #1",
+en: "The local truncation error of the Taylor series method of order p is:",
+ar: "خطأ البتر المحلي لطريقة متسلسلة تايلور من الرتبة p هو:",
+opts: ["O(h^{p−1})", "O(h^p)", "O(h^{p+1})", "O(h^{p+2})"],
+ans: 2,
+exp: "خطأ البتر المحلي (LTE) دائماً أعلى بدرجة واحدة من رتبة الطريقة: O(h^{p+1})، أما الخطأ العام فهو O(h^p)."
+},
+{
+id: "p1_mcq_2", phase: 1, cat: "p1_mcq", type: "mcq", src: "8.pdf ص 6 — #2",
+en: "The real interval of absolute stability of Heun’s third-order method is approximately:",
+ar: "فترة الاستقرار المطلق الحقيقية لطريقة هيوين من الرتبة الثالثة (RK3) هي تقريباً:",
+opts: ["(−2, 0)", "(−2.51, 0)", "(−2.785, 0)", "(−∞, 0)"],
+ans: 1,
+exp: "الفترة الصحيحة هي (−2.51, 0). وتذكّر الترتيب: Euler (−2, 0) < Heun 3rd (−2.51, 0) < RK4 (−2.785, 0).",
+warn: "تنبيه: القيمة الصحيحة لفترة الاستقرار هي (−2.51, 0) وليست (−3.5, 0)."
+},
+{
+id: "p1_mcq_3", phase: 1, cat: "p1_mcq", type: "mcq", src: "8.pdf ص 6 — #3",
+en: "Applied to y' = λy, the backward Euler method gives y_{n+1} = E(λh) y_n, where E(λh) equals:",
+ar: "عند تطبيق أويلر الضمني على y' = λy، فإن دالة الاستقرار E(λh) تساوي:",
+opts: ["1 + λh", "1 − λh", "1 / (1 − λh)", "(1 + λh/2) / (1 − λh/2)"],
+ans: 2,
+exp: "من y_{n+1} = y_n + hλ y_{n+1} نجمع الحدود: (1 − λh)y_{n+1} = y_n، إذن E(λh) = 1 / (1 − λh)."
+},
+{
+id: "p1_mcq_4", phase: 1, cat: "p1_mcq", type: "mcq", src: "8.pdf ص 6 — #4",
+en: "For y' = −10y, Euler’s method is absolutely stable if and only if:",
+ar: "للمعادلة y' = −10y، تكون طريقة أويلر الصريح مستقرة مطلقاً إذا وفقط إذا:",
+opts: ["0 < h < 0.1", "0 < h < 0.2", "0 < h < 2", "for every h > 0"],
+ans: 1,
+exp: "بما أن λ = −10، الشرط هو −2 < −10h < 0. بقسمة المتباينة على −10 وعكسها نجد 0 < h < 2/10 = 0.2."
+},
+{
+id: "p1_mcq_5", phase: 1, cat: "p1_mcq", type: "mcq", src: "8.pdf ص 6 — #5",
+en: "The third-order Adams–Moulton formula is:",
+ar: "صيغة Adams–Moulton من الرتبة الثالثة هي:",
+opts: [
+"y_{n+1} = y_n + (h/12)(5f_{n+1} + 8f_n − f_{n−1})",
+"y_{n+1} = y_n + (h/12)(23f_n − 16f_{n−1} + 5f_{n−2})",
+"y_{n+1} = y_{n−1} + (h/3)(f_{n+1} + 4f_n + f_{n−1})",
+"y_{n+1} = y_n + (h/2)(f_{n+1} + f_n)"
+],
+ans: 0,
+exp: "الصحيح هو (A) لأن Adams–Moulton طريقة ضمنية وتحتوي على f_{n+1}. أما (B) فهي Adams–Bashforth الصريحة، و(C) هي Simpson، و(D) هي Trapezoidal.",
+warn: "انتبه جداً: الصحيح 100% هو (A)؛ لأن الخيار (B) هو صيغة Adams–Bashforth الصريحة وليست Adams–Moulton الضمنية."
+},
+{
+id: "p1_mcq_6", phase: 1, cat: "p1_mcq", type: "mcq", src: "8.pdf ص 6 — #6",
+en: "To start the four-step Adams–Bashforth method from y₀, the number of extra starting values to be computed by a single-step method is:",
+ar: "لبدء طريقة Adams–Bashforth ذات الأربع خطوات من y₀، كم قيمة ابتدائية إضافية نحتاج حسابها بطريقة خطوة واحدة؟",
+opts: ["1", "2", "3", "4"],
+ans: 2,
+exp: "الطريقة تحتاج أربع قيم (y₀, y₁, y₂, y₃) لحساب y₄. وبما أن y₀ معطاة، نحتاج حساب 3 قيم إضافية (y₁, y₂, y₃)."
+},
+{
+id: "p1_mcq_7", phase: 1, cat: "p1_mcq", type: "mcq", src: "8.pdf ص 6 — #7",
+en: "The number of evaluations of f per step of the classical RK4 method is:",
+ar: "عدد تقييمات الدالة f في كل خطوة من خطوات RK4 الكلاسيكية هو:",
+opts: ["1", "2", "3", "4"],
+ans: 3,
+exp: "نحسب أربعة ميول في كل خطوة: k1, k2, k3, k4."
+},
+{
+id: "p1_mcq_8", phase: 1, cat: "p1_mcq", type: "mcq", src: "8.pdf ص 6–7 — #8",
+en: "With central differences and step h, the condition u'(0) = β gives the fictitious value:",
+ar: "باستخدام الفروقات المركزية وخطوة h، الشرط u'(0) = β يعطي النقطة الوهمية u_{−1}:",
+opts: ["u_{−1} = u₁ + 2hβ", "u_{−1} = u₁ − 2hβ", "u_{−1} = u₀ − hβ", "u_{−1} = 2u₀ − u₁"],
+ans: 1,
+exp: "من (u₁ − u_{−1}) / (2h) = β نضرب في 2h فنحصل على u₁ − u_{−1} = 2hβ، إذن u_{−1} = u₁ − 2hβ."
+},
+{
+id: "p1_mcq_9", phase: 1, cat: "p1_mcq", type: "mcq", src: "8.pdf ص 7 — #9",
+en: "For u_t = u_{xx} with h = 0.1, the largest time step for which the explicit scheme is stable is:",
+ar: "لمعادلة الحرارة u_t = u_{xx} مع h = 0.1، أكبر خطوة زمنية k تضمن استقرار FTCS الصريحة هي:",
+opts: ["k = 0.001", "k = 0.005", "k = 0.01", "k = 0.05"],
+ans: 1,
+exp: "شرط الاستقرار k / h² ≤ 1/2، ومنه k ≤ (0.1)² / 2 = 0.01 / 2 = 0.005."
+},
+{
+id: "p1_mcq_10", phase: 1, cat: "p1_mcq", type: "mcq", src: "8.pdf ص 7 — #10",
+en: "The Crank–Nicolson scheme with r = 1 reads:",
+ar: "صيغة Crank–Nicolson عندما r = 1 هي:",
+opts: [
+"−u_{i−1,j+1} + 4u_{i,j+1} − u_{i+1,j+1} = u_{i−1,j} + u_{i+1,j}",
+"−u_{i−1,j+1} + 6u_{i,j+1} − u_{i+1,j+1} = u_{i−1,j} + 2u_{i,j} + u_{i+1,j}",
+"u_{i,j+1} = u_{i−1,j} − u_{i,j} + u_{i+1,j}",
+"−u_{i−1,j+1} + 2u_{i,j+1} − u_{i+1,j+1} = 0"
+],
+ans: 0,
+exp: "بتعويض r = 1 في الصيغة العامة: 2 + 2r = 4 و 2 − 2r = 0، فيختفي الحد الأوسط u_{i,j} في الطرف الأيمن."
+},
+{
+id: "p1_mcq_11", phase: 1, cat: "p1_mcq", type: "mcq", src: "8.pdf ص 7 — #11",
+en: "For the Laplace equation on the unit square with h = 1/4 and Dirichlet data, the number of unknowns and ρ(B) of the Jacobi matrix are:",
+ar: "لمعادلة لابلاس على مربع الوحدة مع h = 1/4 وشروط ديركليه، عدد المجاهيل و ρ(B) لمصفوفة جاكوبي هما:",
+opts: ["16, 0.5", "9, cos(π/4) ≈ 0.7071", "9, 0.5", "25, cos(π/4)"],
+ans: 1,
+exp: "بما أن N = 1/h = 4، عدد النقاط الداخلية (4 − 1)² = 9، و ρ(B) = ½(cos(π/4) + cos(π/4)) = cos(π/4) ≈ 0.7071."
+},
+{
+id: "p1_mcq_12", phase: 1, cat: "p1_mcq", type: "mcq", src: "8.pdf ص 7 — #12",
+en: "If μ = ρ(B) = 0.8 for a consistently ordered matrix, then ω_b and ρ(L_{ω_b}) are:",
+ar: "إذا كان μ = ρ(B) = 0.8، فإن معامل الاسترخاء الأمثل ω_b و ρ(L_{ω_b}) هما:",
+opts: ["1.25, 0.25", "1.5, 0.5", "1.25, 0.64", "1.6, 0.6"],
+ans: 0,
+exp: "من قانون يونغ: ω_b = 2 / (1 + √(1 − 0.64)) = 2 / (1 + 0.6) = 2 / 1.6 = 1.25، ومنها ρ(L_{ω_b}) = ω_b − 1 = 0.25."
+},
+{
+id: "p1_mcq_13", phase: 1, cat: "p1_mcq", type: "mcq", src: "8.pdf ص 7 — #13",
+en: "If ρ(G) = 0.5, the number of iterations needed to reduce the error by a factor 10⁻⁶ is about:",
+ar: "إذا كان ρ(G) = 0.5، فعدد التكرارات اللازم لتقليل الخطأ بمقدار 10⁻⁶ هو تقريباً:",
+opts: ["6", "12", "20", "40"],
+ans: 2,
+exp: "نحسب k ≈ ln(10⁶) / (−ln(0.5)) ≈ 13.8155 / 0.6931 ≈ 19.93 ≈ 20 تكراراً."
+},
+{
+id: "p1_mcq_14", phase: 1, cat: "p1_mcq", type: "mcq", src: "8.pdf ص 7 — #14",
+en: "In the five-point formula for u_{xx} + u_{yy} = 0 on a square mesh, the coefficient of the central value u_{ij} is:",
+ar: "في صيغة النقاط الخمس لمعادلة لابلاس u_{xx} + u_{yy} = 0 على شبكة مربعة، معامل النقطة المركزية u_{ij} هو:",
+opts: ["1", "−2", "−4", "4"],
+ans: 2,
+exp: "في الصيغة القياسية u_{i−1,j} + u_{i+1,j} + u_{i,j−1} + u_{i,j+1} − 4u_{ij} = 0 يكون معامل u_{ij} هو −4."
+},
+{
+id: "p1_mcq_15", phase: 1, cat: "p1_mcq", type: "mcq", src: "8.pdf ص 7 — #15",
+en: "In MATLAB, the statements  f = @(x,y) 2*x*y; f(1,2)  return:",
+ar: "في MATLAB، الأمران f = @(x,y) 2*x*y; f(1,2) يعيدان القيمة:",
+opts: ["an error", "2", "4", "6"],
+ans: 2,
+exp: "بالتعويض المباشر x = 1 و y = 2: ناتج 2 × 1 × 2 = 4."
+},
+{
+id: "p1_eu_1", phase: 1, cat: "p1_euler", type: "mcq", src: "8.pdf ص 15 — Euler #1",
+en: "Using Euler’s method you obtain y_{j+1} = y_j + h·a·y_j (a constant, h time step). What is the ODE?",
+ar: "إذا أعطتك طريقة أويلر العلاقة y_{j+1} = y_j + h a y_j، فما هي المعادلة التفاضلية الأصلية؟",
+opts: ["dy/dt = a y", "dy/dt = a", "dy/dt = h a y", "dy/dt = h a"],
+ans: 0,
+exp: "بمقارنة y_{j+1} = y_j + h f(t_j, y_j) نجد مباشرةً f = a y، أي dy/dt = a y."
+},
+{
+id: "p1_eu_2", phase: 1, cat: "p1_euler", type: "mcq", src: "8.pdf ص 15 — Euler #2",
+en: "The local truncation error for Euler’s method is:",
+ar: "خطأ البتر المحلي لطريقة أويلر هو:",
+opts: ["O(1)", "O(h)", "O(h²)", "O(h³)"],
+ans: 2,
+exp: "خطأ الخطوة الواحدة (LTE) هو O(h²)، والخطأ العام المتراكم هو O(h)."
+},
+{
+id: "p1_eu_3", phase: 1, cat: "p1_euler", type: "mcq", src: "8.pdf ص 15 — Euler #3",
+en: "dy/dx = (y − 2)/(x + 2), y(2) = −1. One Euler step gives the approximation at x = 2.5:",
+ar: "للمعادلة dy/dx = (y − 2)/(x + 2) مع y(2) = −1، خطوة أويلر واحدة تعطي عند x = 2.5 القيمة:",
+opts: ["0.75", "0.25", "−0.625", "−1", "−1.375"],
+ans: 4,
+exp: "الخطوة h = 2.5 − 2 = 0.5. نعوّض: y(2.5) ≈ −1 + 0.5 × (−1 − 2)/(2 + 2) = −1 + 0.5 × (−0.75) = −1.375."
+},
+{
+id: "p1_eu_4", phase: 1, cat: "p1_euler", type: "mcq", src: "8.pdf ص 15 — Euler #4",
+en: "2 dy/dx + y cos(y) = 0, y(π) = π. One Euler step gives the approximation at x = 3π/2:",
+ar: "للمعادلة 2 dy/dx + y cos(y) = 0 مع y(π) = π، خطوة أويلر واحدة تعطي عند x = 3π/2 القيمة:",
+opts: ["π + π²/4", "π − π²/4", "π/2", "π²/2", "0"],
+ans: 0,
+exp: "نعزل المشتقة: y' = −(y/2)cos(y). عند y = π يكون cos(π) = −1 فيصبح الميل +π/2. مع h = π/2: y ≈ π + (π/2)(π/2) = π + π²/4."
+},
+{
+id: "p1_eu_5", phase: 1, cat: "p1_euler", type: "mcq", src: "8.pdf ص 15 — Euler #5",
+en: "dy/dt − y² − t = 0, y(0) = 1. Euler with h = 1 gives the approximation of y(2):",
+ar: "للمعادلة dy/dt − y² − t = 0 مع y(0) = 1، أويلر مع h = 1 يعطي قيمة y(2):",
+opts: ["1", "2", "7", "9"],
+ans: 2,
+exp: "y' = y² + t. الخطوة 1: y(1) = 1 + 1·(1² + 0) = 2. الخطوة 2: y(2) = 2 + 1·(2² + 1) = 2 + 5 = 7."
+},
+{
+id: "p2_1", phase: 2, cat: "p2_curr", type: "tf", src: "المرحلة 2 — تصنيف PDEs",
+en: "A second-order PDE A u_{xx} + B u_{xy} + C u_{yy} + … = 0 is parabolic when B² − 4AC = 0.",
+ar: "تُصنَّف المعادلة التفاضلية الجزئية A u_{xx} + B u_{xy} + C u_{yy} + … = 0 بأنها مكافئة (Parabolic) إذا كان B² − 4AC = 0.",
+ans: true,
+exp: "صحيح. تذكّر القاعدة الأساسية: إهليلجية (Elliptic) عند B²−4AC < 0، مكافئة (Parabolic) عند = 0، وزائدية (Hyperbolic) عند > 0."
+},
+{
+id: "p2_2", phase: 2, cat: "p2_curr", type: "tf", src: "المرحلة 2 — تصنيف PDEs",
+en: "Laplace’s equation u_{xx} + u_{yy} = 0 is a hyperbolic PDE.",
+ar: "معادلة لابلاس u_{xx} + u_{yy} = 0 معادلة من النوع الزائدي (Hyperbolic).",
+ans: false,
+exp: "خطأ. فيها A = 1, B = 0, C = 1 فالمميّز B² − 4AC = −4 < 0، إذن هي إهليلجية (Elliptic)."
+},
+{
+id: "p2_3", phase: 2, cat: "p2_curr", type: "tf", src: "المرحلة 2 — شابتر 4 (1D BVP)",
+en: "Discretizing a linear second-order 1D BVP with central finite differences produces a tridiagonal linear system Au = b.",
+ar: "تقطيع مسألة قيمة حدية خطية من الرتبة الثانية في بعد واحد (1D BVP) بالفروق المركزية ينتج نظاماً خطياً ثلاثي القطر (Tridiagonal).",
+ans: true,
+exp: "صحيح. لأن كل معادلة عند العقدة j تربط فقط بين ثلاث قيم متجاورة: u_{j-1} و u_j و u_{j+1}."
+},
+{
+id: "p2_4", phase: 2, cat: "p2_curr", type: "tf", src: "المرحلة 2 — فرق Laplace و Poisson",
+en: "In Laplace’s equation the right-hand side is zero (u_{xx} + u_{yy} = 0), whereas in Poisson’s equation it is nonzero (u_{xx} + u_{yy} = f(x,y)).",
+ar: "في معادلة لابلاس يكون الطرف الأيمن صفراً، بينما في معادلة بواسون يكون الطرف الأيمن دالة غير صفرية f(x,y).",
+ans: true,
+exp: "صحيح. Laplace: u_{xx} + u_{yy} = 0، و Poisson: u_{xx} + u_{yy} = f(x,y)."
+},
+{
+id: "p2_5", phase: 2, cat: "p2_curr", type: "tf", src: "المرحلة 2 — الشروط الحدية",
+en: "A Dirichlet boundary condition specifies the value of u on the boundary, whereas a Neumann boundary condition specifies its derivative.",
+ar: "شرط ديركليه الحدي (Dirichlet) يحدد قيمة الدالة u على الحد، بينما شرط نيومان (Neumann) يحدد مشتقتها على الحد.",
+ans: true,
+exp: "صحيح. وإذا جمع الشرط بين الدالة ومشتقتها مثل u'(0) + u(0) = 1 يُسمى شرطاً مختلطاً (Robin / Mixed)."
+},
+{
+id: "p2_6", phase: 2, cat: "p2_curr", type: "tf", src: "المرحلة 2 — تراتبية الدقة",
+en: "From most accurate to least accurate, the order of IVP methods is: RK4 > Heun (3rd) > Midpoint (RK2) > Euler.",
+ar: "الترتيب الصحيح لطرق IVP من الأكثر دقة إلى الأقل دقة هو: RK4 > Heun (3rd) > Midpoint > Euler.",
+ans: true,
+exp: "صحيح. لأن رتبها على التوالي هي: 4 ثم 3 ثم 2 ثم 1."
+},
+{
+id: "p2_7", phase: 2, cat: "p2_curr", type: "tf", src: "المرحلة 2 — معادلة الحرارة",
+en: "The implicit backward-time scheme (BTCS) for the heat equation is stable only when r ≤ 1/2.",
+ar: "طريقة أويلر الضمنية (BTCS) لمعادلة الحرارة مستقرة فقط عندما r ≤ 1/2.",
+ans: false,
+exp: "خطأ. طريقة BTCS الضمنية مستقرة بلا شروط (Unconditionally Stable) لكل r > 0؛ أما شرط r ≤ 1/2 فهو للصريحة (FTCS)."
+},
+{
+id: "p2_8", phase: 2, cat: "p2_curr", type: "tf", src: "المرحلة 2 — معادلة الموجة",
+en: "The explicit central scheme (CTCS) for the wave equation u_{tt} = a² u_{xx} is stable when R = ak/h ≤ 1.",
+ar: "شرط استقرار الطريقة الصريحة المركزية (CTCS) لمعادلة الموجة u_{tt} = a² u_{xx} هو R = ak/h ≤ 1.",
+ans: true,
+exp: "صحيح. تذكّر الفرق الأساسي: في معادلة الحرارة الصريحة r ≤ 1/2، وفي معادلة الموجة الصريحة R ≤ 1."
+},
+{
+id: "p2_9", phase: 2, cat: "p2_curr", type: "tf", src: "المرحلة 2 — Jacobi و Gauss–Seidel",
+en: "In Jacobi’s method, newly computed values from the current iteration are used immediately to update the remaining nodes.",
+ar: "في طريقة جاكوبي (Jacobi) نستخدم القيم الجديدة المحسوبة في نفس التكرار فوراً لتحديث باقي العقد.",
+ans: false,
+exp: "خطأ. هذا وصف طريقة Gauss–Seidel. أما Jacobi فتعتمد فقط على قيم التكرار السابق القديم."
+},
+{
+id: "p2_10", phase: 2, cat: "p2_curr", type: "tf", src: "المرحلة 2 — طريقة SOR",
+en: "Setting the relaxation parameter ω = 1 in the SOR method reduces it to Jacobi’s method.",
+ar: "عند وضع معامل الاسترخاء ω = 1 في طريقة SOR فإنها تتحول تماماً إلى طريقة جاكوبي (Jacobi).",
+ans: false,
+exp: "خطأ. عند ω = 1 تتحول SOR إلى طريقة Gauss–Seidel وليس Jacobi."
+},
+{
+id: "p2_11", phase: 2, cat: "p2_curr", type: "tf", src: "المرحلة 2 — الميد (Taylor و RK)",
+en: "Taylor’s series method of order p requires computing higher-order derivatives analytically, whereas Runge–Kutta methods avoid computing analytical derivatives.",
+ar: "طريقة متسلسلة تايلور تتطلب حساب المشتقات العليا تحليلياً، بينما طرق Runge–Kutta تتجنّب حساب المشتقات التحليلية.",
+ans: true,
+exp: "صحيح. هذه هي الميزة الأساسية لطرق Runge–Kutta على طريقة تايلور رغم تساوي الرتبة."
+},
+{
+id: "p3_1", phase: 3, cat: "p3_mcq", type: "mcq", src: "المرحلة 3 — تصنيف PDEs",
+en: "Which of the following second-order PDEs is classified as HYPERBOLIC?",
+ar: "أي من المعادلات التفاضلية الجزئية التالية تُصنَّف بأنها زائدية (Hyperbolic)؟",
+opts: [
+"u_{xx} + u_{yy} = 0",
+"u_{xx} + u_{yy} = xy",
+"u_t = α u_{xx}",
+"u_{tt} = a² u_{xx}"
+],
+ans: 3,
+exp: "معادلة الموجة u_{tt} − a² u_{xx} = 0 فيها B² − 4AC = 4a² > 0، فهي زائدية (Hyperbolic)."
+},
+{
+id: "p3_2", phase: 3, cat: "p3_mcq", type: "mcq", src: "المرحلة 3 — تراتبية الدقة",
+en: "Which single-step IVP method has the HIGHEST global order of accuracy?",
+ar: "أي طريقة من طرق الخطوة الواحدة التالية لها أعلى رتبة دقة عامة؟",
+opts: [
+"Explicit Euler’s method",
+"Midpoint method (RK2)",
+"Heun’s third-order method (RK3)",
+"Classical fourth-order Runge–Kutta (RK4)"
+],
+ans: 3,
+exp: "الترتيب من الأدق للأقل: RK4 (الرتبة الرابعة) > Heun 3rd (الثالثة) > Midpoint (الثانية) > Euler (الأولى)."
+},
+{
+id: "p3_3", phase: 3, cat: "p3_mcq", type: "mcq", src: "المرحلة 3 — فترة الاستقرار",
+en: "The real interval of absolute stability of the classical RK4 method is approximately:",
+ar: "فترة الاستقرار المطلق الحقيقية لطريقة RK4 الكلاسيكية هي تقريباً:",
+opts: [
+"(−2, 0)",
+"(−2.51, 0)",
+"(−2.785, 0)",
+"(−∞, 0)"
+],
+ans: 2,
+exp: "احفظها بسهولة: Euler و RK2: (−2, 0)، Heun 3rd: (−2.51, 0)، RK4: (−2.785, 0)، Backward Euler: (−∞, 0)."
+},
+{
+id: "p3_4", phase: 3, cat: "p3_mcq", type: "mcq", src: "المرحلة 3 — شرط خطوة أويلر",
+en: "For y' = −5y, Explicit Euler’s method (−2 < λh < 0) is absolutely stable if and only if:",
+ar: "للمعادلة y' = −5y، تكون طريقة أويلر الصريحة مستقرة مطلقاً إذا وفقط إذا كان:",
+opts: [
+"0 < h < 0.2",
+"0 < h < 0.4",
+"0 < h < 2",
+"h > 0 (for all h)"
+],
+ans: 1,
+exp: "بتعويض λ = −5 في −2 < λh < 0 ينتج −2 < −5h < 0 ⇐⇒ 0 < h < 2/5 = 0.4."
+},
+{
+id: "p3_5", phase: 3, cat: "p3_mcq", type: "mcq", src: "المرحلة 3 — تحويل الرتبة الثانية",
+en: "To reduce y'' + 2y' − xy = 0 to a first-order system by setting z = y', the equation for z' is:",
+ar: "لتحويل المعادلة y'' + 2y' − xy = 0 إلى نظام من الرتبة الأولى بوضع z = y'، فإن معادلة z' هي:",
+opts: [
+"z' = 2z − xy",
+"z' = xy − 2z",
+"z' = −xy − 2z",
+"z' = 2z + xy"
+],
+ans: 1,
+exp: "نعزل y'' في الطرف الأيسر: y'' = xy − 2y'، ثم نبدّل y' بـ z فينتج z' = xy − 2z."
+},
+{
+id: "p3_6", phase: 3, cat: "p3_mcq", type: "mcq", src: "المرحلة 3 — طريقة Milne",
+en: "To compute y_4 using Milne–Simpson’s method, how many starting values (including y_0) are needed?",
+ar: "لحساب y_4 باستخدام طريقة Milne–Simpson، كم عدد القيم الابتدائية المطلوبة (شاملة y_0)؟",
+opts: [
+"2 values (y_0, y_1)",
+"3 values (y_0, y_1, y_2)",
+"4 values (y_0, y_1, y_2, y_3)",
+"5 values (y_0, y_1, y_2, y_3, y_4)"
+],
+ans: 2,
+exp: "طريقة Milne–Simpson تحتاج 4 قيم ابتدائية للبدء وهي y_0, y_1, y_2, y_3 (ثم تحسب y_4)."
+},
+{
+id: "p3_7", phase: 3, cat: "p3_mcq", type: "mcq", src: "المرحلة 3 — الشروط الحدية",
+en: "A boundary condition of the form u'(0) − u(0) = 1 is called a:",
+ar: "الشرط الحدي الذي يأخذ الصورة u'(0) − u(0) = 1 يُسمّى:",
+opts: [
+"Dirichlet boundary condition",
+"Neumann boundary condition",
+"Robin (Mixed) boundary condition",
+"Initial condition"
+],
+ans: 2,
+exp: "لأنه يجمع بين قيمة الدالة u(0) ومشتقتها u'(0) معاً على الحد، فهو شرط مختلط (Robin / Mixed)."
+},
+{
+id: "p3_8", phase: 3, cat: "p3_mcq", type: "mcq", src: "المرحلة 3 — طريقة SOR",
+en: "In the SOR iterative method, choosing the relaxation factor in the range 1 < ω < 2 is called:",
+ar: "في طريقة SOR التكرارية، اختيار معامل الاسترخاء في الفترة 1 < ω < 2 يُسمّى:",
+opts: [
+"Under-relaxation",
+"Over-relaxation",
+"Gauss–Seidel method",
+"Jacobi method"
+],
+ans: 1,
+exp: "عند 1 < ω < 2 يسمى استرخاءً فائقاً (Over-relaxation)، وعند 0 < ω < 1 استرخاءً تحتياً (Under-relaxation)، وعند ω = 1 هو Gauss–Seidel."
+},
+{
+id: "p3_9", phase: 3, cat: "p3_mcq", type: "mcq", src: "المرحلة 3 — علاقات Young",
+en: "For a consistently ordered matrix, if the Jacobi spectral radius is ρ(B) = 0.6, then ρ(L_1) for Gauss–Seidel is:",
+ar: "لمصفوفة مرتّبة باتساق، إذا كان نصف القطر الطيفي لجاكوبي ρ(B) = 0.6، فإن ρ(L_1) لجاوس–سيدل يساوي:",
+opts: [
+"0.30",
+"0.36",
+"0.60",
+"0.80"
+],
+ans: 1,
+exp: "من العلاقة الأساسية لـ Young: ρ(L_1) = [ρ(B)]² = (0.6)² = 0.36."
+},
+{
+id: "p3_10", phase: 3, cat: "p3_mcq", type: "mcq", src: "المرحلة 3 — معادلة الحرارة",
+en: "Which scheme for the heat equation u_t = α u_{xx} is BOTH unconditionally stable AND second-order accurate in time O(k² + h²)?",
+ar: "أي مخطط لمعادلة الحرارة u_t = α u_{xx} يجمع بين الاستقرار غير المشروط والدقة من الرتبة الثانية في الزمن O(k² + h²)؟",
+opts: [
+"Explicit FTCS",
+"Implicit BTCS",
+"Crank–Nicolson",
+"Euler’s method"
+],
+ans: 2,
+exp: "طريقة Crank–Nicolson هي الوحيدة التي تجمع الاستقرار غير المشروط مع دقة الرتبة الثانية في الزمن والمكان O(k² + h²)."
+}
+];
+const Q_MAP = new Map(QUESTIONS.map(q => [q.id, q]));
+const CAT_ORDER = ["p1_tf", "p1_mcq", "p1_euler", "p2_curr", "p3_mcq", "all"];
+const CAT_NAMES = {
+all: "جميع الأسئلة (60)",
+p1_tf: "صح/خطأ 8.pdf",
+p1_mcq: "اختياري 8.pdf",
+p1_euler: "أويلر 8.pdf",
+p2_curr: "صح/خطأ المنهج كامل",
+p3_mcq: "اختياري المنهج كامل"
+};
+const STORAGE_KEY = "math636_quiz_v2_60_mastery";
+let appState = {
+theme: "light",
+cat: "all",
+saved: {},            // { [id]: true }
+onlyUnanswered: false,
+onlySaved: false,
+shuffle: false,
+sessions: {}          // { [cat]: { round, pool, answers, mistakeCounts, masteredRounds, idx, view: "quiz"|"summary" } }
+};
+function getBaseIds(cat) {
+return QUESTIONS.filter(q => cat === "all" || q.cat === cat).map(q => q.id);
+}
+function createFreshSession(cat) {
+const pool = getBaseIds(cat);
+return {
+round: 1,
+pool,
+answers: {},         // { [id]: { picked, correct } } for CURRENT round
+mistakeCounts: {},   // { [id]: number } cumulative mistakes across rounds
+mastered: false,
+roundsToMaster: null,
+idx: 0,
+view: "quiz"
+};
+}
+function getSession(cat = appState.cat) {
+if (!appState.sessions[cat] || !Array.isArray(appState.sessions[cat].pool)) {
+appState.sessions[cat] = createFreshSession(cat);
+}
+const s = appState.sessions[cat];
+s.pool = s.pool.filter(id => Q_MAP.has(id));
+if (!s.pool.length) s.pool = getBaseIds(cat);
+return s;
+}
+function loadState() {
+try {
+const raw = localStorage.getItem(STORAGE_KEY);
+if (raw) {
+const parsed = JSON.parse(raw);
+if (parsed && typeof parsed === "object") {
+appState = Object.assign(appState, parsed);
+}
+}
+} catch (e) {}
+applyTheme();
+}
+function saveState() {
+try {
+localStorage.setItem(STORAGE_KEY, JSON.stringify({
+theme: appState.theme,
+cat: appState.cat,
+saved: appState.saved,
+sessions: appState.sessions
+}));
+} catch (e) {}
+}
+function applyTheme() {
+document.documentElement.setAttribute("data-theme", appState.theme === "dark" ? "dark" : "light");
+const icon = document.getElementById("themeIcon");
+if (appState.theme === "dark") {
+icon.innerHTML = '<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>';
+} else {
+icon.innerHTML = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+}
+}
+function escHtml(s) {
+return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+}
+function fmtBdi(s) {
+return escHtml(s).replace(/(8\.pdf|Euler #[0-9]+|#[0-9]+|Ch\.[0-9]+)/g, '<bdi dir="ltr">$1</bdi>');
+}
+function fmtMath(s) {
+let out = escHtml(s);
+out = out.replace(/\^\{([^{}]+)\}/g, "<sup>$1</sup>");
+out = out.replace(/_\{([^{}]+)\}/g, "<sub>$1</sub>");
+out = out.replace(/_\{([^{}]+)\}/g, "<sub>$1</sub>");
+out = out.replace(/\^([a-zA-Z0-9])/g, "<sup>$1</sup>");
+out = out.replace(/([A-Za-zρλμωαφyufxkhR])_([a-zA-Z0-9∞]+)/g, "$1<sub>$2</sub>");
+return out;
+}
+function arabicCount(n, singular, dual, plural3to10, plural11plus) {
+if (n === 1) return singular;
+if (n === 2) return dual;
+if (n >= 3 && n <= 10) return `${n} ${plural3to10}`;
+return `${n} ${plural11plus}`;
+}
+function getRoundStats(sess) {
+const total = sess.pool.length;
+let ok = 0, wrong = 0;
+const wrongIds = [];
+for (const id of sess.pool) {
+const a = sess.answers[id];
+if (a) {
+if (a.correct) ok++;
+else { wrong++; wrongIds.push(id); }
+}
+}
+const left = total - ok - wrong;
+const completed = left === 0 && total > 0;
+return { total, ok, wrong, left, wrongIds, completed };
+}
+function getVisibleList(sess) {
+let list = sess.pool.map(id => Q_MAP.get(id)).filter(Boolean);
+if (appState.onlyUnanswered) {
+list = list.filter(q => !sess.answers[q.id]);
+}
+if (appState.onlySaved) {
+list = list.filter(q => !!appState.saved[q.id]);
+}
+return list;
+}
+function startRetryRound() {
+const sess = getSession();
+const st = getRoundStats(sess);
+if (!st.wrongIds.length) return;
+sess.round += 1;
+sess.pool = [...st.wrongIds];
+sess.answers = {};
+sess.idx = 0;
+sess.view = "quiz";
+appState.onlyUnanswered = false;
+appState.onlySaved = false;
+saveState();
+render();
+window.scrollTo({ top: 0, behavior: "smooth" });
+}
+function resetCurrentSection(confirmFirst = true) {
+if (confirmFirst && !confirm(`متأكد تبغى تبدأ قسم «${CAT_NAMES[appState.cat]}» من الجولة 1 من جديد؟`)) return;
+appState.sessions[appState.cat] = createFreshSession(appState.cat);
+appState.onlyUnanswered = false;
+appState.onlySaved = false;
+appState.shuffle = false;
+saveState();
+render();
+window.scrollTo({ top: 0, behavior: "smooth" });
+}
+function burstConfetti() {
+if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+const canvas = document.getElementById("confettiCanvas");
+const ctx = canvas.getContext("2d");
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+const colors = ["#0D7A6F", "#047857", "#D97706", "#0F2438", "#38BDF8"];
+const pieces = Array.from({ length: 70 }, () => ({
+x: canvas.width * (0.2 + Math.random() * 0.6),
+y: canvas.height * 0.28,
+vx: (Math.random() - 0.5) * 9,
+vy: -Math.random() * 9 - 3,
+size: 5 + Math.random() * 5,
+rot: Math.random() * Math.PI * 2,
+vrot: (Math.random() - 0.5) * 0.25,
+color: colors[Math.floor(Math.random() * colors.length)],
+life: 1
+}));
+let frames = 0;
+function step() {
+ctx.clearRect(0, 0, canvas.width, canvas.height);
+frames++;
+let alive = false;
+for (const p of pieces) {
+p.x += p.vx;
+p.y += p.vy;
+p.vy += 0.28;
+p.rot += p.vrot;
+p.life -= 0.014;
+if (p.life > 0) {
+alive = true;
+ctx.save();
+ctx.globalAlpha = Math.max(0, p.life);
+ctx.translate(p.x, p.y);
+ctx.rotate(p.rot);
+ctx.fillStyle = p.color;
+ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
+ctx.restore();
+}
+}
+if (alive && frames < 110) requestAnimationFrame(step);
+else ctx.clearRect(0, 0, canvas.width, canvas.height);
+}
+requestAnimationFrame(step);
+}
+function renderSummary(sess, st) {
+const card = document.getElementById("quizCard");
+const pct = st.total ? Math.round((st.ok / st.total) * 100) : 100;
+const radius = 52;
+const circ = 2 * Math.PI * radius;
+const offset = circ - (pct / 100) * circ;
+if (st.wrongIds.length > 0) {
+const errWord = arabicCount(st.wrongIds.length, "سؤال واحد", "سؤالين", "أسئلة", "سؤالاً");
+const retryBtnText = st.wrongIds.length === 1
+? `إعادة السؤال المتبقي الآن (الجولة ${sess.round + 1})`
+: st.wrongIds.length === 2
+? `إعادة السؤالين المتبقيين الآن (الجولة ${sess.round + 1})`
+: `إعادة الـ ${st.wrongIds.length} أخطاء الآن (الجولة ${sess.round + 1})`;
+const title = sess.round === 1
+? `أنهيت الجولة 1 — تراك أخطأت في ${errWord}`
+: `تقدّم رائع في الجولة ${sess.round}! بقي لك ${errWord} بس`;
+const sub = sess.round === 1
+? `أجبت إجابة صحيحة على ${st.ok} من ${st.total}. عشان تثبت الأخطاء في بالك 100%، بنعيد لك فقط الأسئلة اللي أخطأت فيها حتى تصير أخطاؤك صفر.`
+: `أتقنت ${st.ok} من ${st.total} في هذه الجولة! خلّنا نعيد ${st.wrongIds.length === 1 ? "هذا السؤال" : "هذه الأسئلة"} الحين لين تحفظها تماماً.`;
+const mistakesHtml = st.wrongIds.map(id => {
+const q = Q_MAP.get(id);
+const preview = q.en ? `<div class="mistake-q ltr">${fmtMath(q.en)}</div>` : "";
+return `
+<div class="mistake-row">
+<div class="mistake-src">${fmtBdi(q.src)}</div>
+${preview}
+<div class="mistake-q">${fmtMath(q.ar)}</div>
+</div>`;
+}).join("");
+card.innerHTML = `
+<div class="summary-wrap">
+<div class="ring-box">
+<svg class="ring-svg" viewBox="0 0 128 128">
+<circle class="ring-bg" cx="64" cy="64" r="${radius}"></circle>
+<circle class="ring-fg warn" cx="64" cy="64" r="${radius}" stroke-dasharray="${circ}" stroke-dashoffset="${offset}"></circle>
+</svg>
+<div class="ring-label">
+<span class="ring-pct">${pct}%</span>
+<span class="ring-frac">${st.ok} / ${st.total}</span>
+</div>
+</div>
+<h2 class="summary-title">${title}</h2>
+<p class="summary-sub">${sub}</p>
+<div class="summary-stats">
+<div class="sum-box"><span class="sum-val accent">الجولة ${sess.round}</span><span class="sum-lbl">الجولة الحالية</span></div>
+<div class="sum-box"><span class="sum-val ok">${st.ok}</span><span class="sum-lbl">إجابات صحيحة</span></div>
+<div class="sum-box"><span class="sum-val err">${st.wrong}</span><span class="sum-lbl">أخطاء للإعادة</span></div>
+</div>
+<div class="cta-stack">
+<button class="cta-primary retry-cta" id="btnStartRetry" type="button">
+<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+<span>${retryBtnText}</span>
+</button>
+<div class="cta-secondary-row">
+<button class="cta-ghost" id="btnReviewRound" type="button">تصفّح إجابات هذه الجولة</button>
+<button class="cta-ghost" id="btnRestartFull" type="button">إعادة القسم كامل من البداية</button>
+</div>
+</div>
+<div class="mistakes-list">
+<p class="mistakes-head">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+<span>الأسئلة التي ستُعاد لك في الجولة ${sess.round + 1} (${st.wrongIds.length}):</span>
+</p>
+${mistakesHtml}
+</div>
+</div>`;
+document.getElementById("btnStartRetry").addEventListener("click", startRetryRound);
+document.getElementById("btnReviewRound").addEventListener("click", () => {
+sess.view = "quiz";
+sess.idx = 0;
+saveState();
+render();
+});
+document.getElementById("btnRestartFull").addEventListener("click", () => resetCurrentSection(true));
+} else {
+const wasNewlyMastered = !sess.mastered;
+sess.mastered = true;
+sess.roundsToMaster = sess.round;
+saveState();
+if (wasNewlyMastered) burstConfetti();
+const roundsLabel = arabicCount(sess.round, "جولة واحدة", "جولتين", "جولات", "جولة");
+const totalInCat = getBaseIds(appState.cat).length;
+const hardestIds = Object.entries(sess.mistakeCounts || {})
+.filter(([, cnt]) => cnt > 0)
+.sort((a, b) => b[1] - a[1]);
+const nextIdx = (CAT_ORDER.indexOf(appState.cat) + 1) % CAT_ORDER.length;
+const nextCat = CAT_ORDER[nextIdx];
+let hardestHtml = "";
+if (hardestIds.length) {
+hardestHtml = `
+<div class="mistakes-list">
+<p class="mistakes-head" style="color:var(--ok);">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+<span>أسئلة أخطأت فيها بالبداية والآن أتقنتها (${hardestIds.length}):</span>
+</p>
+${hardestIds.slice(0, 6).map(([id, cnt]) => {
+const q = Q_MAP.get(id);
+if (!q) return "";
+return `<div class="mistake-row">
+<div class="mistake-src">${fmtBdi(q.src)} · أُعيدت ${arabicCount(cnt, "مرة", "مرتين", "مرات", "مرة")} وثبتت ✓</div>
+<div class="mistake-q">${fmtMath(q.ar)}</div>
+</div>`;
+}).join("")}
+</div>`;
+}
+card.innerHTML = `
+<div class="summary-wrap">
+<div class="ring-box">
+<svg class="ring-svg" viewBox="0 0 128 128">
+<circle class="ring-bg" cx="64" cy="64" r="${radius}"></circle>
+<circle class="ring-fg" cx="64" cy="64" r="${radius}" stroke-dasharray="${circ}" stroke-dashoffset="0"></circle>
+</svg>
+<div class="ring-label">
+<span class="ring-pct" style="color:var(--ok);">100%</span>
+<span class="ring-frac">إتقان كامل</span>
+</div>
+</div>
+<h2 class="summary-title">كفو! أتقنت قسم «${CAT_NAMES[appState.cat]}» بالكامل</h2>
+<p class="summary-sub">أنهيت جميع أسئلة القسم (${totalInCat}) بدون أي خطأ متبقٍ خلال ${roundsLabel}. كل الأسئلة الصعبة صارت الآن ثابتة ومضبوطة للاختبار!</p>
+<div class="summary-stats">
+<div class="sum-box"><span class="sum-val ok">${totalInCat}</span><span class="sum-lbl">سؤال مُتقَن</span></div>
+<div class="sum-box"><span class="sum-val accent">${sess.round}</span><span class="sum-lbl">عدد الجولات</span></div>
+<div class="sum-box"><span class="sum-val ok">0</span><span class="sum-lbl">أخطاء متبقية</span></div>
+</div>
+<div class="cta-stack">
+<button class="cta-primary" id="btnNextSection" type="button">
+<span>الانتقال للقسم التالي: ${CAT_NAMES[nextCat]}</span>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+</button>
+<div class="cta-secondary-row">
+<button class="cta-ghost" id="btnRestartMastered" type="button">التدرب على القسم من جديد</button>
+</div>
+</div>
+${hardestHtml}
+</div>`;
+document.getElementById("btnNextSection").addEventListener("click", () => {
+appState.cat = nextCat;
+appState.onlyUnanswered = false;
+appState.onlySaved = false;
+saveState();
+render();
+window.scrollTo({ top: 0, behavior: "smooth" });
+});
+document.getElementById("btnRestartMastered").addEventListener("click", () => resetCurrentSection(false));
+}
+}
+function render() {
+const sess = getSession();
+const st = getRoundStats(sess);
+document.querySelectorAll(".tab").forEach(btn => {
+const c = btn.dataset.cat;
+btn.classList.toggle("active", c === appState.cat);
+const oldDot = btn.querySelector(".tab-done-dot");
+if (oldDot) oldDot.remove();
+if (appState.sessions[c]?.mastered) {
+const dot = document.createElement("span");
+dot.className = "tab-done-dot";
+dot.title = "تم إتقان القسم 100%";
+btn.prepend(dot);
+}
+});
+const pill = document.getElementById("roundPill");
+if (sess.round === 1) {
+pill.innerHTML = `الجولة 1 · ${fmtBdi(CAT_NAMES[appState.cat])}`;
+pill.classList.remove("retry");
+} else {
+pill.textContent = `جولة تثبيت الأخطاء #${sess.round} · ${arabicCount(sess.pool.length, "سؤال واحد", "سؤالين", "أسئلة", "سؤالاً")}`;
+pill.classList.add("retry");
+}
+document.getElementById("sTotal").textContent = st.total;
+document.getElementById("sCorrect").textContent = st.ok;
+document.getElementById("sWrong").textContent = st.wrong;
+document.getElementById("sLeft").textContent = st.left;
+document.getElementById("progOk").style.width = st.total ? (st.ok / st.total * 100) + "%" : "0%";
+document.getElementById("progNo").style.width = st.total ? (st.wrong / st.total * 100) + "%" : "0%";
+const retryBanner = document.getElementById("retryBanner");
+if (sess.round > 1 && sess.view === "quiz") {
+retryBanner.style.display = "flex";
+const retryDesc = sess.pool.length === 1
+? "السؤال الواحد اللي أخطأت فيه سابقاً"
+: sess.pool.length === 2
+? "السؤالين اللي أخطأت فيهما سابقاً"
+: `الـ ${sess.pool.length} ${sess.pool.length <= 10 ? "أسئلة" : "سؤالاً"} اللي أخطأت فيها سابقاً`;
+document.getElementById("retryBannerText").textContent =
+`أنت الآن في الجولة ${sess.round}: نعيد فقط ${retryDesc} حتى تثبت 100%.`;
+} else {
+retryBanner.style.display = "none";
+}
+document.getElementById("btnOnlyUnanswered").classList.toggle("on", appState.onlyUnanswered);
+document.getElementById("btnOnlySaved").classList.toggle("on", appState.onlySaved);
+document.getElementById("btnShuffle").classList.toggle("on", appState.shuffle);
+const btnViewSum = document.getElementById("btnViewSummary");
+btnViewSum.style.display = (st.completed && sess.view === "quiz") ? "inline-flex" : "none";
+const jumpBox = document.getElementById("jumpBox");
+const bottomDock = document.getElementById("bottomDock");
+if (sess.view === "summary" && st.completed) {
+jumpBox.style.display = "none";
+bottomDock.style.display = "none";
+renderSummary(sess, st);
+return;
+}
+sess.view = "quiz";
+bottomDock.style.display = "block";
+const list = getVisibleList(sess);
+const card = document.getElementById("quizCard");
+const btnPrev = document.getElementById("btnPrev");
+const btnNext = document.getElementById("btnNext");
+const btnNextLabel = document.getElementById("btnNextLabel");
+if (!list.length) {
+card.innerHTML = `<div class="empty-state"><strong>ما فيه أسئلة تطابق الفلتر الحالي</strong>جرّب إلغاء فلتر «غير المحلولة» أو «المحفوظة» بالأعلى.</div>`;
+btnPrev.disabled = true;
+btnNext.disabled = true;
+btnNextLabel.textContent = "التالي";
+btnNext.className = "nav-btn primary";
+jumpBox.style.display = "none";
+return;
+}
+if (sess.idx >= list.length) sess.idx = list.length - 1;
+if (sess.idx < 0) sess.idx = 0;
+const q = list[sess.idx];
+const prevAns = sess.answers[q.id];
+const isSaved = !!appState.saved[q.id];
+const prevMistakes = sess.mistakeCounts?.[q.id] || 0;
+const phaseBadge = q.phase === 1
+? `<span class="badge badge-p1">المرحلة 1 · <bdi dir="ltr">8.pdf</bdi></span>`
+: q.phase === 2
+? `<span class="badge badge-p2">المرحلة 2 · صح/خطأ شامل</span>`
+: `<span class="badge badge-p3">المرحلة 3 · اختياري شامل</span>`;
+const retryTag = (sess.round > 1 && prevMistakes > 0)
+? `<span class="badge badge-retry">أخطأت فيه ${arabicCount(prevMistakes, "مرة", "مرتين", "مرات", "مرة")}</span>`
+: "";
+let bodyHtml = "";
+if (q.en) {
+bodyHtml += `<div class="q-en">${fmtMath(q.en)}</div>`;
+bodyHtml += `<div class="q-ar">${fmtMath(q.ar)}</div>`;
+} else {
+bodyHtml += `<div class="q-ar-only">${fmtMath(q.ar)}</div>`;
+}
+let optsHtml = "";
+if (q.type === "tf") {
+const tCls = prevAns ? (q.ans === true ? "correct" : (prevAns.picked === true ? "wrong" : "")) : "";
+const fCls = prevAns ? (q.ans === false ? "correct" : (prevAns.picked === false ? "wrong" : "")) : "";
+optsHtml = `
+<div class="options tf">
+<button class="opt-btn tf-btn ${tCls}" data-val="true" type="button">
+<span class="opt-key">1</span><span>صح · True</span>
+</button>
+<button class="opt-btn tf-btn ${fCls}" data-val="false" type="button">
+<span class="opt-key">2</span><span>خطأ · False</span>
+</button>
+</div>`;
+} else {
+const letters = ["A", "B", "C", "D", "E"];
+optsHtml = `<div class="options">` + q.opts.map((opt, i) => {
+let cls = "";
+if (prevAns) {
+if (i === q.ans) cls = "correct";
+else if (i === prevAns.picked) cls = "wrong";
+}
+return `<button class="opt-btn ltr ${cls}" data-val="${i}" type="button">
+<span class="opt-key">${letters[i]}</span>
+<span>${fmtMath(opt)}</span>
+</button>`;
+}).join("") + `</div>`;
+}
+let fbHtml = "";
+if (prevAns) {
+const isOk = prevAns.correct;
+const okIcon = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>`;
+const noIcon = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>`;
+fbHtml = `
+<div class="feedback ${isOk ? "ok" : "no"}">
+<div class="feedback-head">${isOk ? okIcon : noIcon}<span>${isOk ? "إجابة صحيحة — ممتاز!" : "إجابة خاطئة — بنعيده لك بنهاية الجولة حتى يثبت:"}</span></div>
+<div>${fmtMath(q.exp)}</div>
+${q.warn ? `<div class="warn-note">${fmtMath(q.warn)}</div>` : ""}
+</div>`;
+}
+let readyBarHtml = "";
+if (st.completed) {
+if (st.wrong > 0) {
+readyBarHtml = `
+<div class="round-ready-bar has-err">
+<div class="round-ready-msg">أنهيت الجولة ${sess.round}! (${st.ok} صحيح · ${st.wrong} ${st.wrong === 1 ? "خطأ" : "أخطاء"}) — جاهز تشوف أخطاءك وتعيدها؟</div>
+<button class="round-ready-btn" id="btnOpenSummaryInline" type="button">عرض الأخطاء وإعادتها</button>
+</div>`;
+} else {
+readyBarHtml = `
+<div class="round-ready-bar">
+<div class="round-ready-msg">ما شاء الله! جاوبت على كل أسئلة الجولة ${sess.round} بدون أي خطأ!</div>
+<button class="round-ready-btn" id="btnOpenSummaryInline" type="button">عرض نتيجة الإتقان 100%</button>
+</div>`;
+}
+}
+card.innerHTML = `
+<div class="card-meta">
+<div class="badges">
+${phaseBadge}
+<span class="badge badge-src">${fmtBdi(q.src)}</span>
+${retryTag}
+</div>
+<div class="meta-right">
+<button class="bookmark-btn ${isSaved ? "saved" : ""}" id="btnBookmark" type="button">
+${isSaved ? "محفوظ ★" : "حفظ ☆"}
+</button>
+<span class="counter">${sess.idx + 1} / ${list.length}</span>
+</div>
+</div>
+${bodyHtml}
+${optsHtml}
+${fbHtml}
+${readyBarHtml}
+`;
+card.querySelectorAll(".opt-btn").forEach(btn => {
+btn.addEventListener("click", () => {
+if (sess.answers[q.id]) return; // already answered in this round
+const picked = q.type === "tf" ? btn.dataset.val === "true" : Number(btn.dataset.val);
+const correct = picked === q.ans;
+sess.answers[q.id] = { picked, correct };
+if (!correct) {
+sess.mistakeCounts[q.id] = (sess.mistakeCounts[q.id] || 0) + 1;
+}
+saveState();
+render();
+});
+});
+document.getElementById("btnBookmark").addEventListener("click", () => {
+if (appState.saved[q.id]) delete appState.saved[q.id];
+else appState.saved[q.id] = true;
+saveState();
+render();
+});
+const inlineSumBtn = document.getElementById("btnOpenSummaryInline");
+if (inlineSumBtn) {
+inlineSumBtn.addEventListener("click", () => {
+sess.view = "summary";
+saveState();
+render();
+window.scrollTo({ top: 0, behavior: "smooth" });
+});
+}
+btnPrev.disabled = sess.idx === 0;
+const isLast = sess.idx >= list.length - 1;
+if (isLast && st.completed) {
+btnNext.disabled = false;
+btnNext.className = st.wrong > 0 ? "nav-btn finish-warn" : "nav-btn finish-ok";
+btnNextLabel.textContent = st.wrong > 0 ? `إنهاء وإعادة الأخطاء (${st.wrong})` : "إنهاء · إتقان 100%";
+} else {
+btnNext.disabled = isLast;
+btnNext.className = "nav-btn primary";
+btnNextLabel.textContent = "التالي";
+}
+jumpBox.style.display = "block";
+document.getElementById("jumpTitle").textContent = sess.round === 1
+? `خريطة الأسئلة (${list.length})`
+: `أسئلة جولة التثبيت #${sess.round} (${list.length})`;
+const jumpGrid = document.getElementById("jumpGrid");
+jumpGrid.innerHTML = list.map((item, i) => {
+const a = sess.answers[item.id];
+const cls = [
+"jdot",
+a ? (a.correct ? "ok" : "no") : "",
+appState.saved[item.id] ? "saved" : "",
+i === sess.idx ? "curr" : ""
+].filter(Boolean).join(" ");
+return `<button class="${cls}" data-i="${i}" type="button">${i + 1}</button>`;
+}).join("");
+jumpGrid.querySelectorAll(".jdot").forEach(dot => {
+dot.addEventListener("click", () => {
+sess.idx = Number(dot.dataset.i);
+saveState();
+render();
+});
+});
+}
+document.getElementById("btnTheme").addEventListener("click", () => {
+appState.theme = appState.theme === "dark" ? "light" : "dark";
+applyTheme();
+saveState();
+});
+document.getElementById("tabs").addEventListener("click", e => {
+const btn = e.target.closest(".tab");
+if (!btn) return;
+appState.cat = btn.dataset.cat;
+appState.onlyUnanswered = false;
+appState.onlySaved = false;
+saveState();
+render();
+});
+document.getElementById("btnOnlyUnanswered").addEventListener("click", () => {
+appState.onlyUnanswered = !appState.onlyUnanswered;
+getSession().idx = 0;
+render();
+});
+document.getElementById("btnOnlySaved").addEventListener("click", () => {
+appState.onlySaved = !appState.onlySaved;
+getSession().idx = 0;
+render();
+});
+document.getElementById("btnShuffle").addEventListener("click", () => {
+appState.shuffle = !appState.shuffle;
+const sess = getSession();
+if (appState.shuffle) {
+for (let i = sess.pool.length - 1; i > 0; i--) {
+const j = Math.floor(Math.random() * (i + 1));
+[sess.pool[i], sess.pool[j]] = [sess.pool[j], sess.pool[i]];
+}
+} else {
+const order = new Map(QUESTIONS.map((q, i) => [q.id, i]));
+sess.pool.sort((a, b) => (order.get(a) ?? 999) - (order.get(b) ?? 999));
+}
+sess.idx = 0;
+saveState();
+render();
+});
+document.getElementById("btnViewSummary").addEventListener("click", () => {
+const sess = getSession();
+sess.view = "summary";
+saveState();
+render();
+window.scrollTo({ top: 0, behavior: "smooth" });
+});
+document.getElementById("btnResetSection").addEventListener("click", () => resetCurrentSection(true));
+document.getElementById("btnExitRetry").addEventListener("click", () => resetCurrentSection(true));
+document.getElementById("btnPrev").addEventListener("click", () => {
+const sess = getSession();
+if (sess.idx > 0) { sess.idx--; saveState(); render(); }
+});
+document.getElementById("btnNext").addEventListener("click", () => {
+const sess = getSession();
+const list = getVisibleList(sess);
+const st = getRoundStats(sess);
+if (sess.idx >= list.length - 1 && st.completed) {
+sess.view = "summary";
+saveState();
+render();
+window.scrollTo({ top: 0, behavior: "smooth" });
+} else if (sess.idx < list.length - 1) {
+sess.idx++;
+saveState();
+render();
+}
+});
+document.addEventListener("keydown", e => {
+if (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA") return;
+const sess = getSession();
+if (sess.view === "summary") {
+if (e.key === "Enter") {
+const retryBtn = document.getElementById("btnStartRetry");
+if (retryBtn) retryBtn.click();
+}
+return;
+}
+const list = getVisibleList(sess);
+if (!list.length) return;
+if (e.key === "ArrowLeft" || e.key === "Enter") {
+document.getElementById("btnNext").click();
+} else if (e.key === "ArrowRight") {
+document.getElementById("btnPrev").click();
+} else if (["1","2","3","4","5"].includes(e.key)) {
+const btns = document.querySelectorAll("#quizCard .opt-btn");
+const i = Number(e.key) - 1;
+if (btns[i]) btns[i].click();
+}
+});
+loadState();
+render();</script>
+</body>
+</html>
