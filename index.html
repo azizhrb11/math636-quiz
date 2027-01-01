@@ -292,7 +292,7 @@ exp: "الخطوة h = 2.5 − 2 = 0.5. نعوّض: y(2.5) ≈ −1 + 0.5 × (�
 id: "p1_eu_4", phase: 1, cat: "p1_euler", type: "mcq", src: "8.pdf ص 15 — Euler #4",
 en: "2 dy/dx + y cos(y) = 0, y(π) = π. One Euler step gives the approximation at x = 3π/2:",
 ar: "للمعادلة 2 dy/dx + y cos(y) = 0 مع y(π) = π، خطوة أويلر واحدة تعطي عند x = 3π/2 القيمة:",
-opts: ["π + π²/4", "π − π²/4", "π/2", "π²/2", "0"],
+opts: ["π + π²/4", "π − π²/2", "3π/4", "π²/2", "0"],
 ans: 0,
 exp: "نعزل المشتقة: y' = −(y/2)cos(y). عند y = π يكون cos(π) = −1 فيصبح الميل +π/2. مع h = π/2: y ≈ π + (π/2)(π/2) = π + π²/4."
 },
@@ -600,7 +600,7 @@ out = out.replace(/\^\{([^{}]+)\}/g, "<sup>$1</sup>");
 out = out.replace(/_\{([^{}]+)\}/g, "<sub>$1</sub>");
 out = out.replace(/_\{([^{}]+)\}/g, "<sub>$1</sub>");
 out = out.replace(/\^([a-zA-Z0-9])/g, "<sup>$1</sup>");
-out = out.replace(/([A-Za-zρλμωαφyufxkhR])_([a-zA-Z0-9∞]+)/g, "$1<sub>$2</sub>");
+out = out.replace(/([A-Za-zρλμωαφyufxkhR'])_([a-zA-Z0-9∞]+)/g, "$1<sub>$2</sub>");
 return out;
 }
 function arabicCount(n, singular, dual, plural3to10, plural11plus) {
