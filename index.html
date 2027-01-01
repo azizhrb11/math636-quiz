@@ -551,11 +551,27 @@ return copy;
 }
 function buildOptOrderForPool(pool, prevOptOrder = null) {
 const map = {};
+let prevPos1 = -1, prevPos2 = -1;
 for (const id of pool) {
 const q = Q_MAP.get(id);
 if (q && q.type === "mcq") {
 const idxs = q.opts.map((_, i) => i);
-map[id] = shuffleArray(idxs, prevOptOrder ? prevOptOrder[id] : null);
+let order = shuffleArray(idxs, prevOptOrder ? prevOptOrder[id] : null);
+if (order.length > 2 && prevPos1 !== -1 && prevPos1 === prevPos2 && order.indexOf(q.ans) === prevPos1) {
+for (let t = 0; t < 12; t++) {
+const cand = shuffleArray(idxs, prevOptOrder ? prevOptOrder[id] : null);
+if (cand.indexOf(q.ans) !== prevPos1) { order = cand; break; }
+}
+if (order.indexOf(q.ans) === prevPos1) {
+const curIdx = order.indexOf(q.ans);
+const swapWith = (curIdx + 1) % order.length;
+[order[curIdx], order[swapWith]] = [order[swapWith], order[curIdx]];
+}
+}
+const correctPos = order.indexOf(q.ans);
+prevPos2 = prevPos1;
+prevPos1 = correctPos;
+map[id] = order;
 }
 }
 return map;
